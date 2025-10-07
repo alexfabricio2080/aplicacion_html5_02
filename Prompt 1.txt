@@ -1,0 +1,31 @@
+Analiza este codigo:
+
+"
+_ continuamos la conversación sobre tu proyecto de gestión de clientes en Vue.js
+_ Ya subi el proyecto a GitHub en: https://github.com/alexfabricio2080/aplicacion-clientes-vue,
+
+_ quiero convertir a html5
+",
+
+$ git add . 
+$ git commit -m "Aplicacion Clientes 01" 
+$ git branch -M main 
+$ git remote add origin https://github.com/alexfabricio2080/aplicacion_cliente_html5.git $ git push -u origin main
+
+
+…or create a new repository on the command line
+
+echo "# aplicacion_html5_02" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/alexfabricio2080/aplicacion_html5_02.git
+git push -u origin main
+
+
+…or push an existing repository from the command line
+
+git remote add origin https://github.com/alexfabricio2080/aplicacion_html5_02.git
+git branch -M main
+git push -u origin main
